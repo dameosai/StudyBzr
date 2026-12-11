@@ -12,32 +12,32 @@ import {
 } from "lucide-react";
 
 const MODULES = [
-  { name: "POS Terminal", icon: ShoppingCart },
-  { name: "Kitchen Display", icon: Utensils },
-  { name: "Floor & Tables", icon: CalendarDays },
-  { name: "Audit History", icon: History },
-  { name: "Admin Analytics", icon: BarChart3 },
+  { name: "Verified Notes", icon: ShoppingCart },
+  { name: "Study Rooms", icon: Utensils },
+  { name: "Past Papers", icon: CalendarDays },
+  { name: "Peer Tutoring", icon: History },
+  { name: "Progress Analytics", icon: BarChart3 },
 ];
 
 const STATS = [
-  { value: "150+", label: "Active Outlets" },
-  { value: "PKR 45M+", label: "Monthly Volume" },
-  { value: "98%", label: "Customer Retention" },
-  { value: "100%", label: "Immutable Audit Trail" },
+  { value: "12,000+", label: "Active Students" },
+  { value: "45,000+", label: "Study Resources" },
+  { value: "98%", label: "Exam Readiness" },
+  { value: "100%", label: "Peer-Verified Notes" },
 ];
 
 const PRINCIPLES = [
   {
-    title: "Integrity in Every Ticket",
-    desc: "Every order, void, and shift handoff is logged automatically with zero manual guesswork.",
+    title: "Quality in Every Resource",
+    desc: "Every study pack, past paper, and formula sheet is reviewed for accuracy and course alignment.",
   },
   {
-    title: "Innovation That Drives Growth",
-    desc: "We build fast, intuitive POS and KDS tools that help cafes and restaurants turn tables faster.",
+    title: "Collaboration That Drives Results",
+    desc: "We build fast, intuitive study rooms and tutor-matching tools that help students master tough topics together.",
   },
   {
-    title: "Security You Can Trust",
-    desc: "Role-based access controls and clear operational boundaries protect your revenue and staff.",
+    title: "Trust You Can Rely On",
+    desc: "Verified creator profiles, transparent ratings, and secure access keep your learning environment safe.",
   },
 ];
 
@@ -47,9 +47,9 @@ const TEAM = [
 ];
 
 const RECENT_TX = [
-  { title: "Table 04 • Dine-In", amount: "PKR 12,500", status: "Paid" },
-  { title: "Counter #02 • Takeaway", amount: "PKR 6,800", status: "Paid" },
-  { title: "Table 11 • Dine-In", amount: "PKR 3,900", status: "Paid" },
+  { title: "CS-301 • Midterm Study Pack", amount: "48 Pages", status: "Verified" },
+  { title: "MATH-202 • Solved Past Papers", amount: "2022–25", status: "Verified" },
+  { title: "CHEM-105 • Organic Flashcards", amount: "120 Cards", status: "Verified" },
 ];
 
 export default function AboutUsContent() {
@@ -63,26 +63,26 @@ export default function AboutUsContent() {
               About Us
             </span>
             <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-gray-900 leading-tight">
-              Redefining the Future of Dining Ops
+              Redefining the Future of Student Learning
             </h1>
             <p className="text-base text-gray-600 leading-relaxed max-w-xl">
-              StudyBzr by DameosAI currently provides two specialized POS systems:{" "}
-              <strong>POS for Cafe</strong> (ordering, Kitchen Display &amp; floor management) and{" "}
-              <strong>POS for General Store</strong> (fast retail checkout, inventory &amp; PKR
+              StudyBzr by DameosAI brings together two core academic tools:{" "}
+              <strong>Notes &amp; Past Papers</strong> (verified course guides &amp; exam prep) and{" "}
+              <strong>Peer Tutoring</strong> (1-on-1 mentorship, live study rooms &amp; progress
               analytics).
             </p>
             <div className="flex flex-wrap items-center gap-3">
               <Link
-                href="/cafe-demo/pos/pos"
+                href="/#pricing"
                 className="inline-flex items-center gap-1.5 px-6 py-3 rounded-full bg-gray-900 hover:bg-gray-800 text-white text-sm font-semibold transition-colors"
               >
-                Try Cafe Demo <ArrowUpRight className="w-4 h-4" />
+                Explore Plans <ArrowUpRight className="w-4 h-4" />
               </Link>
               <Link
                 href="/pages/contact"
                 className="px-6 py-3 rounded-full bg-white border border-gray-200 hover:border-orange-300 text-gray-800 text-sm font-semibold transition-colors"
               >
-                Contact Sales
+                Contact Us
               </Link>
             </div>
           </div>
@@ -91,12 +91,12 @@ export default function AboutUsContent() {
             <div className="relative rounded-3xl bg-gradient-to-br from-[#fff3e8] via-white to-orange-50 border border-orange-100 p-6 sm:p-8 shadow-sm">
               <div className="bg-white rounded-2xl border border-gray-100 p-5 shadow-xs space-y-4">
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-semibold text-gray-500">Daily Revenue (PKR)</span>
+                  <span className="text-xs font-semibold text-gray-500">Monthly Study Downloads</span>
                   <span className="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold">
                     +18.4%
                   </span>
                 </div>
-                <div className="text-3xl font-extrabold text-gray-900">PKR 390,000</div>
+                <div className="text-3xl font-extrabold text-gray-900">45,200+</div>
                 <div className="grid grid-cols-3 gap-3 pt-2 border-t border-gray-100 text-xs">
                   <div>
                     <p className="text-gray-400">Orders</p>
