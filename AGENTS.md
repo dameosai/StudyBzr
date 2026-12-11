@@ -15,3 +15,11 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+## Project Workflow & Documentation
+
+Before making any changes, follow these 3 steps in order:
+
+1. **Read & Perform Changes**: Read [md/changes.md](./md/changes.md) first, then perform the requested changes.
+2. **Security Audit**: Audit security using the globally installed Cloudflare audit skill and record findings in [md/security-audit.md](./md/security-audit.md).
+3. **Push to GitHub**: Commit and push the verified code to `https://github.com/dameosai/StudyBzr`.
