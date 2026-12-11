@@ -28,8 +28,8 @@ export default function Footer() {
             className="flex w-full items-center"
           >
             <Image
-              src="/logo/dameosai.png"
-              alt="DameosPOS"
+              src="/logo/studybazar.png"
+              alt="Studybazar"
               width={140}
               height={36}
               className="h-9 w-auto object-contain"
