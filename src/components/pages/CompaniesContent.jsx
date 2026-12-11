@@ -3,13 +3,13 @@ import { ArrowUpRight, Building2, GraduationCap, Layers, Sparkles } from "lucide
 
 const SISTER_COMPANIES = [
   {
-    name: "StudyBzr Notes",
-    tag: "Study Materials & Past Papers",
+    name: "DameosPOS",
+    tag: "Point of Sale",
     description:
-      "Verified lecture notes, solved past papers, and interactive flashcards organized by university and course.",
-    href: "/",
-    cta: "Explore StudyBzr",
-    external: false,
+      "Modern point-of-sale software for sales, inventory, and customer management across growing businesses.",
+    href: "https://pos.dameosai.com",
+    cta: "Visit DameosPOS",
+    external: true,
     icon: Layers,
   },
   {
@@ -17,7 +17,7 @@ const SISTER_COMPANIES = [
     tag: "AI & Automation",
     description:
       "Custom AI agents, workflow automation, and full-stack cloud software tailored for growing businesses.",
-    href: "https://studybzr.com",
+    href: "https://dameosai.com",
     cta: "Visit DameosAI",
     external: true,
     icon: Sparkles,
@@ -66,12 +66,12 @@ export default function CompaniesContent() {
             </p>
           </div>
           <a
-            href="https://studybzr.com"
+            href="https://dameosai.com"
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gray-900 hover:bg-gray-800 text-white text-sm font-semibold transition-colors shrink-0 self-start md:self-center"
           >
-            <span>Visit studybzr.com</span>
+            <span>Visit DameosAI</span>
             <ArrowUpRight className="w-4 h-4" />
           </a>
         </div>
