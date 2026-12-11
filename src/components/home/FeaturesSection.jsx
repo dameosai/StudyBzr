@@ -18,9 +18,9 @@ export default function FeaturesSection() {
 
           <div className="max-w-sm space-y-4">
             <p className="text-sm text-gray-500 leading-relaxed">
-              Currently offering two dedicated POS systems: <strong>POS for Cafe</strong> (dine-in,
-              takeaway &amp; kitchen prep queues) and <strong>POS for General Store</strong> (quick
-              retail billing, stock control &amp; executive analytics).
+              Currently offering two dedicated learning hubs: <strong>Notes &amp; Past Papers</strong> (verified
+              course guides &amp; exam prep) and <strong>Peer Tutoring</strong> (1-on-1
+              mentorship, live study rooms &amp; progress analytics).
             </p>
             <a
               href="#pricing"
@@ -119,36 +119,36 @@ export default function FeaturesSection() {
             </div>
           </div>
 
-          {/* Card 2: POS & Kitchen Routing Preview */}
+          {/* Card 2: Study Packs & Course Library Preview */}
           <div className="group rounded-3xl bg-[#f8f9fa] border border-gray-100 p-6 sm:p-8 hover:border-orange-200 hover:shadow-md transition-all flex flex-col justify-between">
             {/* Visual UI Mockup */}
             <div className="bg-white rounded-2xl border border-gray-200/80 p-4 sm:p-5 shadow-xs mb-6 overflow-hidden">
               <div className="flex items-center justify-between mb-4">
                 <div className="flex items-center gap-2">
                   <UtensilsCrossed className="w-4 h-4 text-emerald-600" />
-                  <span className="text-xs font-bold text-gray-800">POS Catalog &amp; Modifiers</span>
+                  <span className="text-xs font-bold text-gray-800">Course Library &amp; Packs</span>
                 </div>
                 <span className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-orange-50 text-orange-600">
-                  Table 04
+                  Fall 2026
                 </span>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-12 gap-3">
                 <div className="sm:col-span-7 grid grid-cols-2 gap-2">
                   {[
-                    { name: "Avocado Bowl", price: "PKR 3,900", tag: "Popular" },
-                    { name: "Herb Salmon", price: "PKR 6,800", tag: "Chef Pick" },
-                    { name: "Matcha Latte", price: "PKR 1,800", tag: "Drink" },
-                    { name: "Truffle Fries", price: "PKR 2,500", tag: "Side" },
-                  ].map((dish) => (
+                    { name: "Data Structures", price: "48 Pages", tag: "Popular" },
+                    { name: "Linear Algebra", price: "Solved", tag: "Top Rated" },
+                    { name: "Organic Chem", price: "120 Cards", tag: "Flashcards" },
+                    { name: "Macroeconomics", price: "2022–25", tag: "Past Papers" },
+                  ].map((pack) => (
                     <div
-                      key={dish.name}
+                      key={pack.name}
                       className="rounded-xl border border-gray-100 bg-gray-50 p-2.5"
                     >
-                      <div className="text-[9px] text-orange-500 font-semibold">{dish.tag}</div>
-                      <div className="text-[11px] font-bold text-gray-800 truncate">{dish.name}</div>
+                      <div className="text-[9px] text-orange-500 font-semibold">{pack.tag}</div>
+                      <div className="text-[11px] font-bold text-gray-800 truncate">{pack.name}</div>
                       <div className="text-[11px] font-semibold text-gray-500 mt-0.5">
-                        {dish.price}
+                        {pack.price}
                       </div>
                     </div>
                   ))}
@@ -156,15 +156,15 @@ export default function FeaturesSection() {
 
                 <div className="sm:col-span-5 rounded-xl bg-gray-900 text-white p-3 flex flex-col justify-between">
                   <div>
-                    <div className="text-[10px] text-gray-400">Active Ticket</div>
-                    <div className="text-xs font-bold mt-0.5">3 Items · Dine-In</div>
+                    <div className="text-[10px] text-gray-400">Active Study Pack</div>
+                    <div className="text-xs font-bold mt-0.5">3 Modules · Ready</div>
                     <div className="text-[10px] text-emerald-400 mt-1">
-                      + Extra dressing, No ice
+                      + Solved past papers included
                     </div>
                   </div>
                   <div className="pt-2 border-t border-gray-800 flex items-center justify-between">
-                    <span className="text-[10px] text-gray-400">Total</span>
-                    <span className="text-sm font-extrabold">PKR 12,500</span>
+                    <span className="text-[10px] text-gray-400">Progress</span>
+                    <span className="text-sm font-extrabold">84%</span>
                   </div>
                 </div>
               </div>
@@ -172,11 +172,11 @@ export default function FeaturesSection() {
 
             <div>
               <h3 className="text-xl font-bold text-gray-900 group-hover:text-orange-600 transition-colors">
-                More efficient customer ordering and kitchen monitoring
+                Smarter exam preparation and peer collaboration
               </h3>
               <p className="text-sm text-gray-500 mt-2 leading-relaxed">
-                Capture custom modifiers, assign dining tables, and route tickets directly to the
-                Kitchen Display System with live prep timers.
+                Explore course-specific notes, practice with solved past papers, and join live
+                study rooms with verified peer tutors.
               </p>
             </div>
           </div>

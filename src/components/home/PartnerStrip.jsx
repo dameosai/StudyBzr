@@ -3,9 +3,9 @@
 import { ShoppingCart, Utensils, CalendarDays, History, BarChart3 } from "lucide-react";
 
 const MODULES = [
-  { name: "POS Terminal", icon: ShoppingCart },
-  { name: "Kitchen Display", icon: Utensils },
-  { name: "Floor & Tables", icon: CalendarDays },
+  { name: "Verified Notes", icon: ShoppingCart },
+  { name: "Study Rooms", icon: Utensils },
+  { name: "Exam Prep", icon: CalendarDays },
   { name: "Audit History", icon: History },
   { name: "Admin Analytics", icon: BarChart3 },
 ];

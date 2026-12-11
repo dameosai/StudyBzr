@@ -5,19 +5,19 @@ import { ChevronDown } from "lucide-react";
 
 const ACCORDION_ITEMS = [
   {
-    title: "Anytime Use, Easy In Management",
+    title: "Anytime Access, Built for Students",
     content:
-      "Access your POS terminal, kitchen order queue, and admin dashboard from any browser or tablet with instant theme support and zero complex setup.",
+      "Access your study packs, past papers, and live study rooms from any browser or mobile device with instant sync and zero complex setup.",
   },
   {
-    title: "Real-Time Kitchen & Floor Synchronization",
+    title: "Real-Time Study Room & Tutor Sync",
     content:
-      "Orders placed at the POS terminal appear immediately on the Kitchen Display System with status tracking from Pending to Cooking to Delivered.",
+      "Book a 1-on-1 tutor or join a peer study room immediately with shared notes, topic Q&A, and live session tracking.",
   },
   {
-    title: "Built-In Role & Staff Controls",
+    title: "Verified Creators & Quality Controls",
     content:
-      "Manage cashiers, kitchen staff, and administrators from a centralized directory with profile photos, status toggles, and activity accountability.",
+      "Browse resources from top-performing students and verified educators with peer ratings, course tags, and moderation checks.",
   },
 ];
 

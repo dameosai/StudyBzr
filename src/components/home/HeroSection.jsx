@@ -91,7 +91,7 @@ export default function HeroSection() {
                   <span className="text-xs font-semibold text-gray-800">Rating &amp; Review</span>
                 </div>
                 <p className="text-[11px] text-gray-500 mt-2 leading-relaxed">
-                  Fast table turnarounds and zero missed kitchen tickets across peak shifts.
+                  Verified course notes and instant tutor matching across top universities.
                 </p>
                 <div className="flex items-center gap-1.5 mt-3">
                   <Star className="w-5 h-5 fill-amber-400 text-amber-400" />
@@ -118,7 +118,7 @@ export default function HeroSection() {
                     </span>
                   </div>
                   <span className="text-[11px] text-gray-400 hidden sm:inline">
-                    Live Kitchen &amp; Floor Sync
+                    Live Notes &amp; Study Sync
                   </span>
                 </div>
 
@@ -137,11 +137,11 @@ export default function HeroSection() {
                       </div>
                       <div className="px-2.5 py-1.5 rounded-lg text-[11px] text-gray-400 flex items-center gap-2">
                         <ShoppingBag className="w-3.5 h-3.5" />
-                        POS Orders
+                        Study Packs
                       </div>
                       <div className="px-2.5 py-1.5 rounded-lg text-[11px] text-gray-400 flex items-center gap-2">
                         <Utensils className="w-3.5 h-3.5" />
-                        Kitchen KDS
+                        Study Rooms
                       </div>
                     </div>
                     <div className="text-[10px] text-gray-500">v2.4 · Online</div>
@@ -152,17 +152,17 @@ export default function HeroSection() {
                     {/* KPI Row */}
                     <div className="grid grid-cols-3 gap-2.5">
                       <div className="bg-white rounded-xl p-3 border border-gray-100 shadow-2xs">
-                        <div className="text-[10px] text-gray-400">Active Orders</div>
-                        <div className="text-lg sm:text-xl font-bold text-gray-900 mt-0.5">342</div>
-                        <div className="text-[10px] text-emerald-600 font-medium">+12% today</div>
+                        <div className="text-[10px] text-gray-400">Active Learners</div>
+                        <div className="text-lg sm:text-xl font-bold text-gray-900 mt-0.5">1,240</div>
+                        <div className="text-[10px] text-emerald-600 font-medium">+14% today</div>
                       </div>
                       <div className="bg-white rounded-xl p-3 border border-gray-100 shadow-2xs">
-                        <div className="text-[10px] text-gray-400">Total Sales</div>
-                        <div className="text-lg sm:text-xl font-bold text-gray-900 mt-0.5">PKR 390,000</div>
+                        <div className="text-[10px] text-gray-400">Notes Downloaded</div>
+                        <div className="text-lg sm:text-xl font-bold text-gray-900 mt-0.5">8,420</div>
                         <div className="text-[10px] text-emerald-600 font-medium">+18% vs avg</div>
                       </div>
                       <div className="bg-white rounded-xl p-3 border border-gray-100 shadow-2xs">
-                        <div className="text-[10px] text-gray-400">Tables Seated</div>
+                        <div className="text-[10px] text-gray-400">Live Tutors</div>
                         <div className="text-lg sm:text-xl font-bold text-gray-900 mt-0.5">18 / 22</div>
                         <div className="text-[10px] text-orange-500 font-medium">4 available</div>
                       </div>
@@ -172,8 +172,8 @@ export default function HeroSection() {
                     <div className="bg-white rounded-2xl p-4 border border-gray-100 shadow-2xs">
                       <div className="flex items-center justify-between mb-3">
                         <div>
-                          <div className="text-xs font-bold text-gray-800">Sales Overview</div>
-                          <div className="text-[10px] text-gray-400">Dine-in vs Takeaway</div>
+                          <div className="text-xs font-bold text-gray-800">Study Activity</div>
+                          <div className="text-[10px] text-gray-400">Notes vs Live Tutoring</div>
                         </div>
                         <span className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-orange-50 text-orange-600">
                           This Week
@@ -203,31 +203,31 @@ export default function HeroSection() {
                 </div>
               </div>
 
-              {/* Floating Mobile POS Frame (responsive: overlaps bottom-left on sm+, tucked below on xs) */}
+              {/* Floating Mobile Study Frame (responsive: overlaps bottom-left on sm+, tucked below on xs) */}
               <div className="mt-4 sm:mt-0 sm:absolute sm:-bottom-6 sm:left-4 w-full sm:w-56 bg-gray-900 rounded-[1.75rem] p-2 shadow-2xl border border-gray-800">
                 <div className="bg-white rounded-[1.35rem] p-3.5 space-y-2.5">
                   <div className="flex items-center justify-between">
-                    <span className="text-[11px] font-bold text-gray-900">Mobile POS</span>
+                    <span className="text-[11px] font-bold text-gray-900">StudyBzr Mobile</span>
                     <span className="text-[10px] px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-600 font-semibold">
                       Live
                     </span>
                   </div>
                   <div className="rounded-xl bg-orange-50/70 p-2.5">
-                    <div className="text-[10px] text-gray-500">Order #1042 · Table 06</div>
-                    <div className="text-base font-extrabold text-gray-900 mt-0.5">PKR 23,500</div>
+                    <div className="text-[10px] text-gray-500">CS-301 · Midterm Pack</div>
+                    <div className="text-base font-extrabold text-gray-900 mt-0.5">48 Pages</div>
                   </div>
                   <div className="space-y-1.5 text-[10px] text-gray-600">
                     <div className="flex justify-between">
-                      <span>2× Matcha Bowl</span>
-                      <span className="font-semibold text-gray-900">PKR 7,800</span>
+                      <span>Past Papers (2022–25)</span>
+                      <span className="font-semibold text-gray-900">Solved</span>
                     </div>
                     <div className="flex justify-between">
-                      <span>1× Grilled Salmon</span>
-                      <span className="font-semibold text-gray-900">PKR 9,000</span>
+                      <span>Flashcard Deck</span>
+                      <span className="font-semibold text-gray-900">120 Cards</span>
                     </div>
                   </div>
                   <div className="w-full text-center py-1.5 rounded-lg bg-gray-900 text-white text-[10px] font-semibold">
-                    Send to Kitchen
+                    Open Study Pack
                   </div>
                 </div>
               </div>
