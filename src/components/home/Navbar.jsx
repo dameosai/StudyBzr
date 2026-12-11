@@ -48,6 +48,7 @@ export default function Navbar() {
             (item.href === "/pages/blogs" &&
               pathname !== "/pages/about-us" &&
               pathname !== "/pages/contact" &&
+              pathname !== "/pages/companies" &&
               pathname !== "/"),
         }))
       : NAV_LINKS;
