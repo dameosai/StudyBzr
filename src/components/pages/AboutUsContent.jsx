@@ -120,7 +120,7 @@ export default function AboutUsContent() {
       {/* 2. Module Strip */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
         <p className="text-xs font-semibold uppercase tracking-wider text-gray-500">
-          Built for Modern Hospitality Teams
+          Built for Modern Students &amp; Educators
         </p>
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
           {MODULES.map(({ name, icon: Icon }) => (
@@ -141,21 +141,21 @@ export default function AboutUsContent() {
           <div className="lg:col-span-6 bg-[#fff8f4] border border-orange-100 rounded-3xl p-8 space-y-6">
             <div className="space-y-2">
               <h2 className="text-2xl font-extrabold text-gray-900">
-                Unified POS &amp; Kitchen Coordination
+                Unified Notes &amp; Peer Tutoring
               </h2>
               <p className="text-sm text-gray-600 leading-relaxed">
-                Every order placed at the counter or tableside routes directly to the Kitchen
-                Display System with real-time status updates.
+                Every course pack, past paper, and study room connects seamlessly with verified
+                peer tutors for real-time exam preparation.
               </p>
             </div>
             <div className="bg-white rounded-2xl border border-gray-200/70 p-5 space-y-3 shadow-xs">
               <div className="flex items-center justify-between text-xs font-semibold text-gray-500">
-                <span>Order #1048 • Table 06</span>
-                <span className="text-orange-600">Preparing</span>
+                <span>CS-301 • Midterm Study Pack</span>
+                <span className="text-orange-600">Verified</span>
               </div>
               <div className="flex items-center justify-between text-sm font-bold text-gray-900">
-                <span>2x Avocado Bowl, 1x Matcha Latte</span>
-                <span>PKR 9,600</span>
+                <span>48 Pages Notes + Solved Past Papers</span>
+                <span>120 Cards</span>
               </div>
             </div>
           </div>
@@ -163,8 +163,8 @@ export default function AboutUsContent() {
           <div className="lg:col-span-6 grid grid-cols-1 gap-6">
             <div className="bg-white border border-gray-200/80 rounded-3xl p-8 flex items-center justify-between shadow-xs">
               <div>
-                <div className="text-3xl font-extrabold text-gray-900">150+</div>
-                <p className="text-sm text-gray-500 mt-1">Cafes &amp; Restaurants Powered</p>
+                <div className="text-3xl font-extrabold text-gray-900">12,000+</div>
+                <p className="text-sm text-gray-500 mt-1">Students &amp; Learners Active</p>
               </div>
               <span className="px-3 py-1 rounded-full bg-orange-100 text-orange-700 text-xs font-semibold">
                 Growing Daily
@@ -173,8 +173,8 @@ export default function AboutUsContent() {
 
             <div className="bg-white border border-gray-200/80 rounded-3xl p-8 space-y-4 shadow-xs">
               <p className="text-sm text-gray-600 leading-relaxed">
-                We&apos;re a team of engineers, hospitality operators, and designers on a mission to
-                make restaurant technology effortless, transparent, and built for local businesses.
+                We&apos;re a team of engineers, educators, and designers on a mission to make
+                academic collaboration effortless, accessible, and built for modern students.
               </p>
               <Link
                 href="/pages/blogs"
@@ -191,10 +191,10 @@ export default function AboutUsContent() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         <div className="max-w-xl space-y-2">
           <h2 className="text-3xl font-extrabold text-gray-900">
-            Powering Growth for Businesses Everywhere
+            Powering Learning for Students Everywhere
           </h2>
           <p className="text-sm text-gray-600">
-            Reliable numbers across every shift, outlet, and dining floor.
+            Reliable resources across every semester, course, and campus.
           </p>
         </div>
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
@@ -217,7 +217,7 @@ export default function AboutUsContent() {
             Guided by Principles, Driven by Innovation
           </h2>
           <p className="text-sm text-gray-600">
-            Everything we ship is designed to remove friction from busy dining rooms.
+            Everything we ship is designed to remove friction from exam prep and study sessions.
           </p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -249,7 +249,7 @@ export default function AboutUsContent() {
             Meet the People Behind the Vision
           </h2>
           <p className="text-sm text-gray-600">
-            Dedicated to building fast, dependable hospitality software.
+            Dedicated to building fast, dependable academic tools.
           </p>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 max-w-2xl mx-auto gap-6">
