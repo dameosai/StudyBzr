@@ -108,7 +108,7 @@ export default function SmoothSimpleSection() {
           <div className="lg:col-span-6 space-y-8">
             <div>
               <p className="text-xs font-semibold uppercase tracking-wider text-orange-500 mb-2">
-                ● Why DameosPOS
+                ● Why StudyBzr
               </p>
               <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-gray-900">
                 Smooth And Simple

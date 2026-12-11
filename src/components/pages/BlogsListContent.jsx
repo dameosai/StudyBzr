@@ -10,7 +10,7 @@ export default function BlogsListContent() {
           Blogs &amp; Insights
         </span>
         <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-gray-900">
-          Latest from DameosPOS
+          Latest from StudyBzr
         </h1>
         <p className="text-base text-gray-600 max-w-2xl leading-relaxed">
           Practical guides on restaurant operations, kitchen efficiency, and retail analytics.

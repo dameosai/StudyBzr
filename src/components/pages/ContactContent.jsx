@@ -50,10 +50,10 @@ export default function ContactContent() {
             <li className="flex items-center gap-3.5">
               <Mail className="w-4 h-4 text-gray-700 shrink-0" />
               <a
-                href="mailto:support@dameosai.com"
+                href="mailto:support@studybzr.com"
                 className="hover:text-orange-600 transition-colors"
               >
-                support@dameosai.com
+                support@studybzr.com
               </a>
             </li>
             <li className="flex items-center gap-3.5">
@@ -68,7 +68,7 @@ export default function ContactContent() {
 
           <div className="rounded-2xl overflow-hidden border border-gray-200 shadow-xs bg-gray-100 h-60">
             <iframe
-              title="DameosPOS Location Map"
+              title="StudyBzr Location Map"
               src="https://www.google.com/maps?q=Lahore,Pakistan&output=embed"
               className="w-full h-full border-0"
               loading="lazy"

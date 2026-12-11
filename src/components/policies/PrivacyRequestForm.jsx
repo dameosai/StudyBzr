@@ -20,7 +20,7 @@ export default function PrivacyRequestForm() {
     <PolicyLayout
       badge="Privacy Rights"
       title="Data Deletion / Privacy Request"
-      subtitle="Submit a request to access, export, correct, or permanently delete your personal data from DameosPOS."
+      subtitle="Submit a request to access, export, correct, or permanently delete your personal data from StudyBzr."
       lastUpdated="December 11, 2026"
     >
       <section className="space-y-3">
@@ -29,10 +29,10 @@ export default function PrivacyRequestForm() {
           We process verified privacy requests within 14 business days. You can use the form below
           or email{" "}
           <a
-            href="mailto:support@dameosai.com?subject=Privacy%20%2F%20Data%20Deletion%20Request"
+            href="mailto:support@studybzr.com?subject=Privacy%20%2F%20Data%20Deletion%20Request"
             className="text-orange-600 font-medium hover:underline"
           >
-            support@dameosai.com
+            support@studybzr.com
           </a>{" "}
           directly.
         </p>

@@ -18,18 +18,18 @@ export default function HeroSection() {
           <div className="lg:col-span-5 space-y-6">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/80 border border-orange-200/70 text-[11px] font-semibold tracking-wider uppercase text-orange-600 shadow-xs">
               <span className="w-1.5 h-1.5 rounded-full bg-orange-500" />
-              DameosPOS Dining Operations
+              StudyBzr Academic Marketplace
             </div>
 
             <h1 className="text-4xl sm:text-5xl xl:text-[3.5rem] font-extrabold tracking-tight text-gray-900 leading-[1.08]">
-              Restaurant Growth,{" "}
+              Smarter Studying,{" "}
               <span className="text-gray-400 font-bold">Simplified.</span>
             </h1>
 
             <p className="text-base sm:text-lg text-gray-600 max-w-md leading-relaxed">
-              Two purpose-built POS solutions in one platform — <strong>POS for Cafe</strong>{" "}
-              (ordering, KDS &amp; table management) and <strong>POS for General Store</strong>{" "}
-              (fast retail checkout, inventory &amp; billing).
+              Two purpose-built learning tools in one platform — <strong>Notes &amp; Past Papers</strong>{" "}
+              (verified course guides &amp; exam prep) and <strong>Peer Tutoring</strong>{" "}
+              (1-on-1 sessions, live study rooms &amp; mentorship).
             </p>
 
             {/* Primary CTA Buttons */}
@@ -114,7 +114,7 @@ export default function HeroSection() {
                     <span className="w-2.5 h-2.5 rounded-full bg-amber-400" />
                     <span className="w-2.5 h-2.5 rounded-full bg-emerald-400" />
                     <span className="ml-2 text-xs font-semibold text-gray-700">
-                      DameosPOS Dashboard
+                      StudyBzr Dashboard
                     </span>
                   </div>
                   <span className="text-[11px] text-gray-400 hidden sm:inline">
@@ -129,7 +129,7 @@ export default function HeroSection() {
                     <div className="space-y-2">
                       <div className="text-xs font-bold text-white mb-4 flex items-center gap-2">
                         <span className="w-2 h-2 rounded-full bg-orange-500" />
-                        DameosPOS
+                        StudyBzr
                       </div>
                       <div className="px-2.5 py-1.5 rounded-lg bg-orange-500/20 text-orange-400 text-[11px] font-semibold flex items-center gap-2">
                         <LayoutGrid className="w-3.5 h-3.5" />

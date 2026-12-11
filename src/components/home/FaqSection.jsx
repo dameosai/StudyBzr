@@ -3,55 +3,55 @@
 import { useState } from "react";
 import { Plus, Minus } from "lucide-react";
 
-const CATEGORIES = ["General", "POS & Kitchen", "Reservations", "Admin & Audit"];
+const CATEGORIES = ["General", "Study Materials", "Tutors & Mentors", "Billing & Access"];
 
 const FAQ_DATA = {
   General: [
     {
-      q: "What are the common features of the DameosPOS system?",
-      a: "DameosPOS unifies a Point-of-Sale terminal, live Kitchen Display System (KDS), interactive table reservations & floor plan, immutable audit history, and an executive Admin Analytics portal.",
+      q: "What is StudyBzr?",
+      a: "StudyBzr is an all-in-one academic marketplace and learning hub where students discover verified study notes, past papers, flashcards, and 1-on-1 peer tutoring.",
     },
     {
-      q: "How does DameosPOS help in managing orders?",
-      a: "Orders flow directly from the POS catalog to the Kitchen Display with live status transitions (Pending, Cooking, Delivered/Sent), prep timers, and printable POS and kitchen receipts.",
+      q: "How does StudyBzr help students prepare for exams?",
+      a: "Students can filter course-specific notes, practice with past exam papers, join live study rooms, and track their revision progress in one unified dashboard.",
     },
     {
-      q: "Can DameosPOS run on tablets and desktop browsers?",
-      a: "Yes. Every screen is built with responsive Tailwind CSS layouts so cashiers, kitchen staff, and managers can operate smoothly on desktops, tablets, and mobile devices.",
+      q: "Can I access StudyBzr on mobile, tablet, and desktop?",
+      a: "Yes. Every page and study tool is built with responsive layouts so you can review notes, book tutors, and collaborate smoothly on any device.",
     },
     {
-      q: "What about order auditability and accountability?",
-      a: "Every completed order is recorded in the non-deletable Audit History log with the responsible agent ID, table number, itemized breakdown, and exact timestamps.",
-    },
-  ],
-  "POS & Kitchen": [
-    {
-      q: "Does the POS support item customizations and modifiers?",
-      a: "Yes. Cashiers can open the Item Customization Modal to attach modifiers, dietary notes, and special kitchen instructions to any dish before sending the ticket.",
-    },
-    {
-      q: "How do kitchen staff track preparation times?",
-      a: "The Kitchen Display System includes live order timers, status filters, and one-click stage progression so nothing gets lost during rush hours.",
+      q: "How are study materials verified for quality?",
+      a: "Every uploaded resource goes through peer ratings, course-code tagging, and moderation checks so you get accurate, high-yield study content.",
     },
   ],
-  Reservations: [
+  "Study Materials": [
     {
-      q: "How does the dining room floor plan work?",
-      a: "Front-of-house staff can view live table availability on the interactive floor plan, manage upcoming bookings, and seat walk-in guests immediately.",
+      q: "What types of resources can I find on StudyBzr?",
+      a: "You can access lecture summaries, solved past papers, formula sheets, lab guides, and interactive flashcard decks organized by university and subject.",
     },
     {
-      q: "Can reservations link directly to POS table selection?",
-      a: "Yes. Table numbers are shared across Reservations and the POS Terminal so orders stay tied to the right table from seating to checkout.",
+      q: "Can creators and top students upload their own notes?",
+      a: "Yes. Verified students and educators can publish their study guides, set access tiers, and earn from downloads and subscriptions.",
     },
   ],
-  "Admin & Audit": [
+  "Tutors & Mentors": [
     {
-      q: "What analytics are included in the Admin Portal?",
-      a: "The Admin Dashboard provides KPI stat cards, sales trend charts, category donut breakdowns, menu management, and staff directories.",
+      q: "How do I book a 1-on-1 tutoring session?",
+      a: "Browse tutors by subject, availability, and student reviews, then book an instant or scheduled session directly from their profile.",
     },
     {
-      q: "Can managers add or update menu items anytime?",
-      a: "Yes. Managers can create categories, add new dishes, update pricing, and organize the menu catalog in real time.",
+      q: "Are group study sessions supported?",
+      a: "Yes. Students can join or host live peer study rooms with shared whiteboards, resource pinning, and topic Q&A.",
+    },
+  ],
+  "Billing & Access": [
+    {
+      q: "What is included in the free vs. Pro student plans?",
+      a: "The free plan gives you access to community previews and basic search, while Pro unlocks unlimited downloads, past paper solutions, and priority tutor matching.",
+    },
+    {
+      q: "Can universities or study clubs get team access?",
+      a: "Yes. We offer campus and organization plans with shared resource libraries, seat management, and usage analytics.",
     },
   ],
 };

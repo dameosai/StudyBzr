@@ -43,7 +43,7 @@ const PRINCIPLES = [
 
 const TEAM = [
   { name: "Talha Abdullah Bangyal", role: "Founder & CEO, DameosAI", initials: "TB", bg: "bg-orange-100 text-orange-700" },
-  { name: "Muhammad Haseeb", role: "Head of Product, DameosPOS", initials: "MH", bg: "bg-emerald-100 text-emerald-700" },
+  { name: "Muhammad Haseeb", role: "Head of Product, StudyBzr", initials: "MH", bg: "bg-emerald-100 text-emerald-700" },
 ];
 
 const RECENT_TX = [
@@ -66,7 +66,7 @@ export default function AboutUsContent() {
               Redefining the Future of Dining Ops
             </h1>
             <p className="text-base text-gray-600 leading-relaxed max-w-xl">
-              DameosPOS by DameosAI currently provides two specialized POS systems:{" "}
+              StudyBzr by DameosAI currently provides two specialized POS systems:{" "}
               <strong>POS for Cafe</strong> (ordering, Kitchen Display &amp; floor management) and{" "}
               <strong>POS for General Store</strong> (fast retail checkout, inventory &amp; PKR
               analytics).
@@ -292,7 +292,7 @@ export default function AboutUsContent() {
 
           <div className="lg:col-span-7 space-y-4">
             <h2 className="text-3xl font-extrabold text-gray-900">
-              Start Your DameosPOS Journey Today
+              Start Your StudyBzr Journey Today
             </h2>
             <p className="text-sm sm:text-base text-gray-600 max-w-lg">
               Launch your POS terminal, kitchen display, and floor management in minutes with

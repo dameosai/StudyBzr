@@ -5,12 +5,12 @@ export const BLOG_POSTS = [
     category: "Operations",
     date: "December 8, 2026",
     readTime: "4 min read",
-    author: "DameosPOS Editorial Team",
+    author: "StudyBzr Editorial Team",
     excerpt:
       "Connecting front-of-house ordering directly to your Kitchen Display System eliminates handwritten tickets and speeds up table turns.",
     content: [
       "During peak dinner service, even a two-minute delay between order entry and kitchen prep can create bottlenecks across the entire dining room.",
-      "With DameosPOS, every order placed at the counter or tableside is routed instantaneously to the Kitchen Display System (KDS) with clear course sequencing and modifier highlights.",
+      "With StudyBzr, every order placed at the counter or tableside is routed instantaneously to the Kitchen Display System (KDS) with clear course sequencing and modifier highlights.",
       "Chefs can mark items as preparing or ready in one tap, automatically notifying servers and updating floor table status in real time.",
     ],
   },
@@ -25,7 +25,7 @@ export const BLOG_POSTS = [
       "Track daily revenue, shift performance, and top-selling menu items across all your cafe and restaurant branches from one dashboard.",
     content: [
       "Growing hospitality brands need visibility into every outlet without waiting for end-of-week spreadsheets.",
-      "DameosPOS unifies live sales, category breakdowns, and staff shift summaries in PKR so owners can spot high-margin items and peak hours immediately.",
+      "StudyBzr unifies live sales, category breakdowns, and staff shift summaries in PKR so owners can spot high-margin items and peak hours immediately.",
       "Immutable audit history ensures every void, discount, and refund is logged with full accountability.",
     ],
   },
@@ -35,12 +35,12 @@ export const BLOG_POSTS = [
     category: "Guest Experience",
     date: "November 25, 2026",
     readTime: "3 min read",
-    author: "DameosPOS Editorial Team",
+    author: "StudyBzr Editorial Team",
     excerpt:
       "Use live table status indicators and reservation linking to seat guests faster and maximize dining room capacity.",
     content: [
       "A well-organized floor plan helps hosts and servers see at a glance which tables are available, occupied, or reserved.",
-      "In DameosPOS, reservations link directly to the POS order screen so servers can open a tab for arriving guests in seconds.",
+      "In StudyBzr, reservations link directly to the POS order screen so servers can open a tab for arriving guests in seconds.",
       "Combining reservation timing with live kitchen prep status keeps wait times predictable and guests happy.",
     ],
   },

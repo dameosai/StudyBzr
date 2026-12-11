@@ -19,7 +19,7 @@ export default function BlogDetailsContent({ slug }) {
   const shareUrl =
     typeof window !== "undefined"
       ? window.location.href
-      : `https://dameospos.vercel.app/pages/${post.slug}`;
+      : `https://StudyBzr.vercel.app/pages/${post.slug}`;
 
   const socialSnippet = `${post.title}\n\n${post.excerpt}\n\nRead more: ${shareUrl}`;
 

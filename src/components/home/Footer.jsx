@@ -24,7 +24,7 @@ export default function Footer() {
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-10 border-b border-gray-200">
           <Link
             href="/"
-            aria-label="DameosPOS home"
+            aria-label="StudyBzr home"
             className="flex w-full items-center"
           >
             <Image
@@ -39,7 +39,7 @@ export default function Footer() {
           <div className="flex items-center gap-3">
             {/* Email */}
             <a
-              href="mailto:support@dameosai.com"
+              href="mailto:support@studybzr.com"
               aria-label="Email support"
               className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-gray-100 text-gray-600 transition-colors hover:bg-orange-500 hover:text-white"
             >
@@ -76,8 +76,8 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 py-12 border-b border-gray-200">
           <div className="lg:col-span-4 space-y-3">
             <p className="text-sm text-gray-500 leading-relaxed max-w-xs">
-              Operations made simple, service made smarter — unifying POS
-              ordering, kitchen coordination, and dining analytics.
+              Learning made simple, exam prep made smarter — unifying verified
+              study notes, past papers, and peer tutoring in one place.
             </p>
             <div
               className="flex items-center gap-3 pt-2"
@@ -145,10 +145,10 @@ export default function Footer() {
             <ul className="space-y-2 text-sm text-gray-500">
               <li>
                 <Link
-                  href="/cafe-demo/auth/login"
+                  href="/#features"
                   className="hover:text-orange-600 transition-colors"
                 >
-                  POS (Cafe)
+                  Notes &amp; Past Papers
                 </Link>
               </li>
               <li>
@@ -156,7 +156,7 @@ export default function Footer() {
                   href="/#pricing"
                   className="hover:text-orange-600 transition-colors"
                 >
-                  POS (General Store)
+                  Tutor Marketplace
                 </Link>
               </li>
             </ul>
@@ -231,7 +231,7 @@ export default function Footer() {
             </form>
             {subscribed && (
               <p className="text-xs text-emerald-600">
-                Thanks for subscribing to DameosPOS updates.
+                Thanks for subscribing to StudyBzr updates.
               </p>
             )}
           </div>
@@ -242,7 +242,7 @@ export default function Footer() {
           <p>
             Copyright &copy; {new Date().getFullYear()}{" "}
             <Link href="/" className="hover:text-orange-600 transition-colors">
-              DameosPOS
+              StudyBzr
             </Link>
           </p>
           <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
@@ -275,7 +275,7 @@ export default function Footer() {
             <span className="text-gray-500">
               Powered by{" "}
               <a
-                href="https://dameosai.com"
+                href="https://studybzr.com"
                 target="_blank"
                 rel="noreferrer"
                 className="hover:text-orange-600 transition-colors"

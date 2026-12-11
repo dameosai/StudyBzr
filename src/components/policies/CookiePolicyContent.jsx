@@ -5,7 +5,7 @@ export default function CookiePolicyContent() {
     <PolicyLayout
       badge="Cookies & Storage"
       title="Cookie Policy"
-      subtitle="How DameosPOS uses browser cookies and local storage to keep your workspace fast and reliable."
+      subtitle="How StudyBzr uses browser cookies and local storage to keep your workspace fast and reliable."
       lastUpdated="December 11, 2026"
     >
       <section className="space-y-3">
@@ -26,7 +26,7 @@ export default function CookiePolicyContent() {
           </li>
           <li>
             <strong>Preference Storage:</strong> Remembers UI settings such as light/dark theme
-            selection (<code className="text-xs bg-gray-100 px-1.5 py-0.5 rounded">DameosPOS_pos_theme</code>).
+            selection (<code className="text-xs bg-gray-100 px-1.5 py-0.5 rounded">StudyBzr_pos_theme</code>).
           </li>
           <li>
             <strong>Analytics &amp; Performance:</strong> Helps us understand feature usage and

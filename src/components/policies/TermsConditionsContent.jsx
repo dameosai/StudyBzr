@@ -5,13 +5,13 @@ export default function TermsConditionsContent() {
     <PolicyLayout
       badge="Legal & Terms"
       title="Terms & Conditions"
-      subtitle="The terms governing your access to and use of the DameosPOS platform and services."
+      subtitle="The terms governing your access to and use of the StudyBzr platform and services."
       lastUpdated="December 11, 2026"
     >
       <section className="space-y-3">
         <h2 className="text-lg font-bold text-gray-900">1. Acceptance of Terms</h2>
         <p>
-          By accessing or using DameosPOS, you agree to be bound by these Terms &amp; Conditions
+          By accessing or using StudyBzr, you agree to be bound by these Terms &amp; Conditions
           and all applicable laws. If you are using the platform on behalf of a restaurant or
           hospitality group, you represent that you have authority to bind that organization.
         </p>
@@ -20,7 +20,7 @@ export default function TermsConditionsContent() {
       <section className="space-y-3">
         <h2 className="text-lg font-bold text-gray-900">2. Permitted Use of the POS</h2>
         <p>
-          DameosPOS provides point-of-sale ordering, kitchen display coordination, floor &amp; table
+          StudyBzr provides point-of-sale ordering, kitchen display coordination, floor &amp; table
           management, and administrative analytics. You agree not to:
         </p>
         <ul className="list-disc pl-5 space-y-1.5 text-gray-600">
@@ -42,7 +42,7 @@ export default function TermsConditionsContent() {
       <section className="space-y-3">
         <h2 className="text-lg font-bold text-gray-900">4. Limitation of Liability</h2>
         <p>
-          To the maximum extent permitted by law, DameosPOS and DameosAI are not liable for
+          To the maximum extent permitted by law, StudyBzr and DameosAI are not liable for
           indirect, incidental, or consequential damages arising from service interruptions,
           third-party network outages, or unauthorized account access resulting from shared
           credentials.
@@ -54,10 +54,10 @@ export default function TermsConditionsContent() {
         <p>
           Questions regarding these terms may be directed to{" "}
           <a
-            href="mailto:support@dameosai.com"
+            href="mailto:support@studybzr.com"
             className="text-orange-600 font-medium hover:underline"
           >
-            support@dameosai.com
+            support@studybzr.com
           </a>
           .
         </p>

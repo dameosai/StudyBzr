@@ -5,13 +5,13 @@ export default function PrivacyPolicyContent() {
     <PolicyLayout
       badge="Legal & Privacy"
       title="Privacy Policy"
-      subtitle="How DameosPOS collects, uses, stores, and protects customer and restaurant operational data."
+      subtitle="How StudyBzr collects, uses, stores, and protects customer and restaurant operational data."
       lastUpdated="December 11, 2026"
     >
       <section className="space-y-3">
         <h2 className="text-lg font-bold text-gray-900">1. Information We Collect</h2>
         <p>
-          When you use DameosPOS, we collect information necessary to operate point-of-sale
+          When you use StudyBzr, we collect information necessary to operate point-of-sale
           terminals, kitchen display systems (KDS), table reservations, and administrative
           reporting. This includes:
         </p>
@@ -45,7 +45,7 @@ export default function PrivacyPolicyContent() {
       <section className="space-y-3">
         <h2 className="text-lg font-bold text-gray-900">3. Data Sharing &amp; Retention</h2>
         <p>
-          DameosPOS does not sell customer or merchant data to third parties. Data is retained only
+          StudyBzr does not sell customer or merchant data to third parties. Data is retained only
           for as long as needed to provide the service, comply with legal obligations, or resolve
           disputes.
         </p>
@@ -64,10 +64,10 @@ export default function PrivacyPolicyContent() {
           </a>{" "}
           page or by emailing{" "}
           <a
-            href="mailto:support@dameosai.com"
+            href="mailto:support@studybzr.com"
             className="text-orange-600 font-medium hover:underline"
           >
-            support@dameosai.com
+            support@studybzr.com
           </a>
           .
         </p>

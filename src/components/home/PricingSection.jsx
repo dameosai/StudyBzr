@@ -11,7 +11,7 @@ const PLANS = [
     bg: "bg-[#f3f9ed]",
     badge: null,
     checkColor: "text-emerald-600",
-    ctaHref: "mailto:hello@dameosai.com?subject=Purchase%20DameosPOS%20Starter%20Plan",
+    ctaHref: "mailto:hello@studybzr.com?subject=Purchase%20StudyBzr%20Starter%20Plan",
     ctaLabel: "Choose Starter",
   },
   {
@@ -21,7 +21,7 @@ const PLANS = [
     bg: "bg-[#eef6fd]",
     badge: "Most Popular",
     checkColor: "text-sky-600",
-    ctaHref: "mailto:hello@dameosai.com?subject=Purchase%20DameosPOS%20Business%20Plan",
+    ctaHref: "mailto:hello@studybzr.com?subject=Purchase%20StudyBzr%20Business%20Plan",
     ctaLabel: "Choose Business",
   },
   {
@@ -31,14 +31,14 @@ const PLANS = [
     bg: "bg-[#fff8eb]",
     badge: null,
     checkColor: "text-amber-600",
-    ctaHref: "mailto:hello@dameosai.com?subject=Purchase%20DameosPOS%20Enterprise%20Plan",
+    ctaHref: "mailto:hello@studybzr.com?subject=Purchase%20StudyBzr%20Enterprise%20Plan",
     ctaLabel: "Choose Enterprise",
   },
 ];
 
 const FEATURE_ROWS = [
   { label: "Unlimited Transactions", values: [true, true, true] },
-  { label: "Kitchen Display (KDS)", values: [true, true, true] },
+  { label: "Live Study Rooms", values: [true, true, true] },
   { label: "Export & Receipts", values: [true, true, true] },
   { label: "Table Floor Plan", values: [true, true, true] },
   { label: "Immutable Audit History", values: [true, true, true] },

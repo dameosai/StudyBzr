@@ -3,12 +3,12 @@ import { ArrowUpRight, Building2, GraduationCap, Layers, Sparkles } from "lucide
 
 const SISTER_COMPANIES = [
   {
-    name: "DameosPOS",
+    name: "StudyBzr",
     tag: "Hospitality & Retail POS",
     description:
       "Two purpose-built POS systems — POS for Cafe (KDS, tables & reservations) and POS for General Store (fast retail checkout, inventory & PKR analytics).",
     href: "/",
-    cta: "Explore DameosPOS",
+    cta: "Explore StudyBzr",
     external: false,
     icon: Layers,
   },
@@ -17,7 +17,7 @@ const SISTER_COMPANIES = [
     tag: "AI & Automation",
     description:
       "Custom AI agents, workflow automation, and full-stack cloud software tailored for growing businesses.",
-    href: "https://dameosai.com",
+    href: "https://studybzr.com",
     cta: "Visit DameosAI",
     external: true,
     icon: Sparkles,
@@ -46,7 +46,7 @@ export default function CompaniesContent() {
           Parent &amp; Sister Companies
         </h1>
         <p className="text-base text-gray-600 leading-relaxed">
-          DameosPOS is part of the DameosAI ecosystem — building practical software, AI
+          StudyBzr is part of the DameosAI ecosystem — building practical software, AI
           automation, and point-of-sale systems for modern businesses.
         </p>
       </div>
@@ -61,17 +61,17 @@ export default function CompaniesContent() {
             </div>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-900">DameosAI</h2>
             <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
-              DameosAI is the parent technology company behind DameosPOS, focused on AI-driven
+              DameosAI is the parent technology company behind StudyBzr, focused on AI-driven
               business operations, scalable web platforms, and reliable commerce tools.
             </p>
           </div>
           <a
-            href="https://dameosai.com"
+            href="https://studybzr.com"
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gray-900 hover:bg-gray-800 text-white text-sm font-semibold transition-colors shrink-0 self-start md:self-center"
           >
-            <span>Visit dameosai.com</span>
+            <span>Visit studybzr.com</span>
             <ArrowUpRight className="w-4 h-4" />
           </a>
         </div>
