@@ -13,7 +13,7 @@ export default function BlogsListContent() {
           Latest from StudyBzr
         </h1>
         <p className="text-base text-gray-600 max-w-2xl leading-relaxed">
-          Practical guides on restaurant operations, kitchen efficiency, and retail analytics.
+          Practical guides on exam preparation, peer tutoring, and smart study habits.
         </p>
       </div>
 
