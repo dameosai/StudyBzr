@@ -9,9 +9,16 @@ import PricingSection from "@/components/home/PricingSection";
 import Footer from "@/components/home/Footer";
 
 export const metadata = {
-  title: "DameosPOS — Restaurant Growth, Simplified",
+  title: "StudyBzr — Learn, Practice, Succeed",
   description:
-    "All-in-one Restaurant Point of Sale terminal, live Kitchen Display System, table reservations, immutable audit history, and executive analytics.",
+    "StudyBzr helps students learn smarter with organized study resources, practice materials, and tools for academic success.",
+  keywords: [
+    "StudyBzr",
+    "online learning",
+    "study resources",
+    "exam preparation",
+    "education",
+  ],
 };
 
 export default function Home() {
