@@ -3,10 +3,10 @@ import { ArrowUpRight, Building2, GraduationCap, Layers, Sparkles } from "lucide
 
 const SISTER_COMPANIES = [
   {
-    name: "StudyBzr",
-    tag: "Hospitality & Retail POS",
+    name: "StudyBzr Notes",
+    tag: "Study Materials & Past Papers",
     description:
-      "Two purpose-built POS systems — POS for Cafe (KDS, tables & reservations) and POS for General Store (fast retail checkout, inventory & PKR analytics).",
+      "Verified lecture notes, solved past papers, and interactive flashcards organized by university and course.",
     href: "/",
     cta: "Explore StudyBzr",
     external: false,
