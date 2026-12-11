@@ -1,9 +1,9 @@
 import Link from "next/link";
 import {
-  ShoppingCart,
-  Utensils,
-  CalendarDays,
-  History,
+  BookOpen,
+  Users,
+  FileText,
+  GraduationCap,
   BarChart3,
   CheckCircle2,
   ShieldCheck,
@@ -12,10 +12,10 @@ import {
 } from "lucide-react";
 
 const MODULES = [
-  { name: "Verified Notes", icon: ShoppingCart },
-  { name: "Study Rooms", icon: Utensils },
-  { name: "Past Papers", icon: CalendarDays },
-  { name: "Peer Tutoring", icon: History },
+  { name: "Verified Notes", icon: BookOpen },
+  { name: "Study Rooms", icon: Users },
+  { name: "Past Papers", icon: FileText },
+  { name: "Peer Tutoring", icon: GraduationCap },
   { name: "Progress Analytics", icon: BarChart3 },
 ];
 
